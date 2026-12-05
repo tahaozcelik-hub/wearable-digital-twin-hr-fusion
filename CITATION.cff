@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or the datasets, please cite them as below."
+title: "Component-level digital twin of a wrist-worn multimodal biosensor: code for sim-to-real heart rate estimation with 1D-CNN fusion"
+type: software
+authors:
+  - family-names: "Özçelik"
+    given-names: "Salih Taha Alperen"
+    orcid: "https://orcid.org/0000-0002-7929-7542"
+    affiliation: "Electrical-Electronics Engineering Department, Engineering Faculty, Bingol University, Bingol 12000, Turkey"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/tahaozcelik-hub/wearable-digital-twin-hr-fusion"
+keywords:
+  - digital twin
+  - wearable biosensor
+  - photoplethysmography
+  - heart rate estimation
+  - sensor fusion
+  - sim-to-real
+  - Simulink
+  - PyTorch

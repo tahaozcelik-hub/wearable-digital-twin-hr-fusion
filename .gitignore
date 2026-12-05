@@ -1,0 +1,10 @@
+data/
+runs/
+release/
+
+__pycache__/
+*.pyc
+
+slprj/
+*.slxc
+*.asv

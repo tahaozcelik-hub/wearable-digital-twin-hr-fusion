@@ -1,0 +1,24 @@
+{
+  "title": "Component-level digital twin of a wrist-worn multimodal biosensor: code for sim-to-real heart rate estimation with 1D-CNN fusion",
+  "upload_type": "software",
+  "description": "MATLAB/Simulink model of a wrist-worn multimodal biosensor (PPG, ECG, accelerometer, EDA, skin temperature) and PyTorch code for heart rate estimation with early, mid and late fusion 1D-CNNs. The code generates the simulated datasets, trains the networks on simulated data, tests them on PPG-DaLiA and WESAD, and runs the fine-tuning and robustness experiments.",
+  "creators": [
+    {
+      "name": "Özçelik, Salih Taha Alperen",
+      "affiliation": "Bingol University",
+      "orcid": "0000-0002-7929-7542"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "digital twin",
+    "wearable biosensor",
+    "photoplethysmography",
+    "heart rate estimation",
+    "sensor fusion",
+    "sim-to-real",
+    "Simulink",
+    "PyTorch"
+  ]
+}
