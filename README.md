@@ -81,7 +81,8 @@ Run all Python scripts from the repository root.
 **Simulated data and trained networks.** The two simulated datasets, the weights of the 75
 trained networks and all result files are attached to the
 [release v1.0.0](https://github.com/tahaozcelik-hub/wearable-digital-twin-hr-fusion/releases/tag/v1.0.0)
-as `sim_train.zip`, `sim_robust.zip` and `runs.zip`. Unpack the archives in the repository root.
+as `sim_train.zip`, `sim_robust.zip` and `runs.zip`. The same archives are deposited on Zenodo:
+<https://doi.org/10.5281/zenodo.24886537>. Unpack the archives in the repository root.
 This gives:
 
 ```text
@@ -182,7 +183,9 @@ summary scripts directly.
 
 ## Citation
 
-If you use the code or the data, please cite this repository; see `CITATION.cff`.
+If you use the code, please cite this repository; see `CITATION.cff`. If you use the simulated
+data or the trained networks, please cite the Zenodo record,
+[doi:10.5281/zenodo.24886537](https://doi.org/10.5281/zenodo.24886537).
 
 ## Licence
 

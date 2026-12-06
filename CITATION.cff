@@ -11,6 +11,10 @@ version: "1.0.0"
 date-released: "2026-12-06"
 license: MIT
 repository-code: "https://github.com/tahaozcelik-hub/wearable-digital-twin-hr-fusion"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24886537"
+    description: "Simulated datasets and trained networks (Zenodo)"
 keywords:
   - digital twin
   - wearable biosensor
