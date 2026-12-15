@@ -1,0 +1,77 @@
+{
+ "ppg_only": {
+  "params": 870465,
+  "macs": 74570880.0,
+  "rf_s": {
+   "input (100 Hz)": 3.95
+  }
+ },
+ "single_all": {
+  "params": 875265,
+  "macs": 76490880.0,
+  "rf_s": {
+   "input (100 Hz)": 3.95
+  }
+ },
+ "mid_all": {
+  "params": 859361,
+  "macs": 71129216.0,
+  "rf_s": {
+   "ppg": 3.95,
+   "acc": 3.98
+  }
+ },
+ "late_all": {
+  "params": 878721,
+  "macs": 74588800.0,
+  "rf_s": {
+   "ppg": 3.95,
+   "acc": 3.98
+  }
+ },
+ "mid_ppg_acc": {
+  "params": 852417,
+  "macs": 71038080.0,
+  "rf_s": {
+   "ppg": 3.95,
+   "acc": 3.98
+  }
+ },
+ "acc_only": {
+  "params": 872385,
+  "macs": 75338880.0,
+  "rf_s": {
+   "input (100 Hz)": 3.95
+  }
+ },
+ "single_ppg_acc": {
+  "params": 873345,
+  "macs": 75722880.0,
+  "rf_s": {
+   "input (100 Hz)": 3.95
+  }
+ },
+ "tcn_single_all": {
+  "params": 906113,
+  "macs": 175188096.0,
+  "rf_s": {
+   "input (100 Hz)": 10.23
+  }
+ },
+ "tcn_mid_all": {
+  "params": 890209,
+  "macs": 169826432.0,
+  "rf_s": {
+   "ppg": 10.23,
+   "acc": 10.26
+  }
+ },
+ "tcn_late_all": {
+  "params": 882849,
+  "macs": 165806720.0,
+  "rf_s": {
+   "ppg": 10.23,
+   "acc": 10.26
+  }
+ }
+}

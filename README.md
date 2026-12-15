@@ -1,8 +1,7 @@
 # Digital twin of a wrist-worn multimodal biosensor
 
-Code for the study *"A Component-Level Digital Twin of a Wrist-Worn Multimodal Biosensor:
-Sim-to-Real Evaluation of Fusion Strategies for 1D-CNN Heart Rate Estimation and Robustness
-Analysis"*.
+Code for the study *"Component-Level Digital Twin of a Wrist-Worn Multimodal Biosensor:
+Sim-to-Real Heart Rate Estimation and Robustness Analysis"*.
 
 The repository has two parts:
 
@@ -13,6 +12,10 @@ The repository has two parts:
 - **Python/PyTorch** (`python/`): 1D-CNNs that estimate heart rate from 8 s windows with early,
   mid and late fusion of the sensor signals. The networks are trained on simulated data only and
   tested on two public datasets recorded with a real wrist device, PPG-DaLiA and WESAD.
+
+The control experiments of the revised manuscript (window length, loss function, second
+architecture, classical tracker, calibration, noise control, IEEE Signal Processing Cup 2015)
+are in [`revision_r1/`](revision_r1/README.md), together with their result files.
 
 ## Results
 
@@ -60,6 +63,7 @@ python/
   validate_ecg_ref.py     checks the ECG-derived reference heart rate
   summarize_sim.py        checks a simulated dataset and writes its record index
 docs/DATA.md              format of the simulated records and of the result files
+revision_r1/              code and result files of the control experiments of the revision (own README)
 ```
 
 ## Requirements
@@ -92,6 +96,10 @@ runs/                     trained networks, predictions and result summaries
 ```
 
 You can also generate both datasets yourself (see below). The files are identical to the archived ones.
+
+The 90 networks of the control experiments, their predictions and result files are attached to the
+[release v1.1.0](https://github.com/tahaozcelik-hub/wearable-digital-twin-hr-fusion/releases/tag/v1.1.0)
+as `runs_revision_r1.zip`; see [`revision_r1/README.md`](revision_r1/README.md).
 
 **Real data.** PPG-DaLiA and WESAD are not included. Download them from the UCI Machine Learning
 Repository and unpack them so that these folders exist:

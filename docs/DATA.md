@@ -74,5 +74,8 @@ runs/hr_ft/summary.json      tables and statistics of the fine-tuning experiment
 runs/hr_robust/summary.json  tables and statistics of the robustness sweep
 ```
 
+The outputs of the control experiments of the revision (`runs_revision_r1.zip`) are described in
+`revision_r1/README.md`.
+
 Model names: `ppg_only`, `early_all`, `mid_all`, `mid_ppg_acc`, `late_all`. Predictions are in bpm
 and follow the window order of the caches built by `python/prepare_data.py`.
